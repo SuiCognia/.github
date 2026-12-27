@@ -1,4 +1,4 @@
-# 🤝 Contributing to the Own-Cognitive-Alliance (OCA)
+# 🤝 Contributing to the SuiCognia
 
 Thank you for standing with us in the fight for cognitive independence! To build an ecosystem where intelligence is a decentralized human right, we need diverse, forward-looking expertise.
 

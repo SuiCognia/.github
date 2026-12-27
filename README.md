@@ -1,4 +1,4 @@
-# 🧠 Own-Cognitive-Alliance (OCA)
+# 🧠 SuiCognia
 
 > *"Intelligence should be a human right, not a corporate subscription."*
 
@@ -14,7 +14,7 @@ In 2026, human cognition is increasingly held hostage by a centralized monopoly:
 ---
 
 ## ⚡ Our Mission
-The **Own-Cognitive-Alliance (OCA)** unites hardware engineers, AI researchers, privacy activists, and policymakers to build an ecosystem where:
+The **SuiCognia** unites hardware engineers, AI researchers, privacy activists, and policymakers to build an ecosystem where:
 
 1. **Cognitive Independence** is guaranteed: Every person owns their AI, running locally on their device.
 2. **Absolute Privacy** is the default: User data never leaves the local hardware.
@@ -23,8 +23,8 @@ The **Own-Cognitive-Alliance (OCA)** unites hardware engineers, AI researchers, 
 
 ---
 
-## 🛡️ The Own-Cognitive-Alliance Standard
-We are defining the global standard for what constitutes a truly "Independent AI Device". Any hardware or software earning the **OCA Certified** badge must guarantee:
+## 🛡️ The SuiCognia Standard
+We are defining the global standard for what constitutes a truly "Independent AI Device". Any hardware or software earning the **SuiCognia Certified** badge must guarantee:
 
 - ✅ **Open Architecture** (e.g., RISC-V or equivalent open silicon)
 - ✅ **Freely Licensed Models** (Compliant with the OSI Open Source AI Definition)
@@ -36,9 +36,9 @@ We are defining the global standard for what constitutes a truly "Independent AI
 ---
 
 ## 🤝 Uniting the Movements
-We are not reinventing the wheel. We are **connecting the wheels**. OCA serves as the bridge between existing open movements:
+We are not reinventing the wheel. We are **connecting the wheels**. SuiCognia serves as the bridge between existing open movements:
 
-| Partner Ecosystem | Their Battle | OCA's Unifying Role |
+| Partner Ecosystem | Their Battle | SuiCognia's Unifying Role |
 | :--- | :--- | :--- |
 | **RISC-V & Open Silicon** | Open hardware architecture | Defining AI-specific open silicon specs |
 | **OSI (OSAID)** | True open-source AI definition | Ensuring models meet strict open criteria |
@@ -50,7 +50,7 @@ We are not reinventing the wheel. We are **connecting the wheels**. OCA serves a
 ## 🚀 Get Involved
 
 ### 🛠️ For Hardware & AI Engineers
-Help us draft the **OCA Reference Architecture**. We need experts in RTL, quantization, and Edge AI to define the blueprints for a $50 cognitive co-processor.
+Help us draft the **SuiCognia Reference Architecture**. We need experts in RTL, quantization, and Edge AI to define the blueprints for a $50 cognitive co-processor.
 👉 *Check our [Technical Repositories](#)*
 
 ### ⚖️ For Activists & Policymakers
@@ -73,4 +73,4 @@ Sign our digital manifesto and spread the word. The future of human thought must
 **🔓 The future is not in the cloud.**  
 **The future is every human owning a sovereign, independent mind.**
 
-*© 2026 Own-Cognitive-Alliance. Documentation licensed under CC BY-SA 4.0.*
+*© 2026 SuiCognia. Documentation licensed under CC BY-SA 4.0.*

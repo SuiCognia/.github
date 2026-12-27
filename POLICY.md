@@ -1,6 +1,6 @@
 # ⚖️ Global Policy & Governance Framework for Cognitive Independence
 
-This document outlines the foundational legal, political, and ethical doctrines of the **Own-Cognitive-Alliance (OCA)**. It serves as a blueprint for global policymakers and technologists to dismantle AI monopolies and guarantee intelligence as a sovereign human right.
+This document outlines the foundational legal, political, and ethical doctrines of the **SuiCognia**. It serves as a blueprint for global policymakers and technologists to dismantle AI monopolies and guarantee intelligence as a sovereign human right.
 
 ---
 
